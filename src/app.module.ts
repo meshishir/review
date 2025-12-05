@@ -7,6 +7,7 @@ import { AuthModule } from './auth/auth.module';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { PhotosModule } from './photos/photos.module';
 import { LoggerMiddleware } from './auth/constants/logger.middleware';
+import { ReviewModule } from './review/review.module';
 
 @Module({
   imports: [
@@ -23,6 +24,8 @@ import { LoggerMiddleware } from './auth/constants/logger.middleware';
     }),
 
     PhotosModule,
+
+    ReviewModule,
   ],
   controllers: [AppController],
   providers: [AppService],
